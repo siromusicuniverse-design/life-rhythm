@@ -1,2 +1,4 @@
-// Fill ONLY with project URL and publishable/anon key. Never service_role or Google secret.
-window.LIFE_CLOUD = { url: '', key: '' };
+window.LIFE_CLOUD = {
+  url: 'https://nvuuaordacsxwvzfriif.supabase.co',
+  key: 'sb_publishable_QZUKyhGmLngguKr5y0y0JA_KuoIZowy'
+};
